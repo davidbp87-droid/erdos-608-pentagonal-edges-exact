@@ -1,0 +1,7 @@
+exact-table witnesses: 4 OK
+brute n=5: p=0 table=0 match=True
+brute n=6: p=9 table=9 match=True
+brute n=7: p=10 table=10 match=True
+upper-bound witnesses: 4 OK
+negative control detected: True
+PASS
