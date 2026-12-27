@@ -69,3 +69,14 @@ Author / submitter: David Balsa <davidbp87@gmail.com>. Publication
 consent: yes. Produced with AI assistance, Muse (Meta) Spark 1.3.
 David Balsa authorized this work and did not personally check the
 mathematics. Not peer reviewed.
+
+## Reviewer note (2026-12-27)
+
+The Erdős Problem a Day reviewer confirmed our exact values and
+reported that an exhaustive enumeration (nauty geng) also gives
+p(9) = 15 and p(10) = 20, well below our upper bounds of 18 and 24,
+and that the bounds for n = 11 and 12 are probably loose too. Those
+two exact values are the reviewer's, cited here only: we have not
+independently verified them (no nauty/geng available in our
+environment), so our claimed results remain p(5..8) exact and
+p(9)<=18, p(10)<=24, p(11)<=30, p(12)<=35 as above.
